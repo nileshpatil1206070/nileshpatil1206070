@@ -15,7 +15,7 @@
 
 ### 🚀 About Me
 
-- 📍 **Data Engineer** based in the **United Kingdom** with **6+ years of total experience** across data engineering, pipeline architecture, and analytics.
+- 📍 **Data Engineer** based in the **United Kingdom** with **4+ years of total experience** across data engineering, pipeline architecture, and analytics.
 - 🏢 Currently working as a **Data Engineer at Quantix IT (UK)**, engineering scalable cloud data pipelines, real-time ingestion, and Databricks Lakehouse architectures.
 - 🛠️ Deep expertise in **Databricks, Delta Lake, Apache Spark / PySpark, Apache Kafka, Apache Airflow, and Cloud Storage (AWS S3 / S3-compatible)**.
 - 🏛️ Strong focus on **Medallion Architecture (Bronze ➔ Silver ➔ Gold)**, Kimball dimensional modeling (Star Schema / Fact & Dim tables), and enterprise data orchestration.
